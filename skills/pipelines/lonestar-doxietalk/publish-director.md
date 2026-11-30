@@ -8,6 +8,7 @@ Use at Stage 7 (`publish`) to generate the complete YouTube packaging kit.
 2. **Generate YouTube Description:**
    * Warm opening in Charlie's voice with emoji highlights (🏡, 🐾, 💰).
    * Exact chapter timestamps for each segment (e.g. `0:00 Introduction`, `0:45 Happy Tails Adoptions`, etc.).
+   * **Direct Dog Profile Links (`detail_url`):** When listing featured available dogs, ALWAYS include the direct CTDR profile link (`detail_url`) for each dog (e.g. `https://www.ctdr.org/animals/detail?AnimalID=...`). For bonded pairs, clearly list both dogs and provide both direct links so viewers can jump straight to each profile to view details or apply.
    * CTDR links: official site (`https://www.ctdr.org`), donation links, foster applications.
    * Format any missing links with explicit placeholders: `[INSERT URL: brief description]`.
    * Standard sign-off: `"Until next time, remember, a rescued heart never forgets." — Charlie 🐾`.

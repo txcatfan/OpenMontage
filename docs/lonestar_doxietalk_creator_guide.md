@@ -54,10 +54,17 @@ graph TD
 1. **Host Monologue & CTDR News:** Charlie welcomes listeners with his signature greeting, introduces the episode month/theme, and shares news (upcoming adoption events, foster needs, medical care sponsorships).
 2. **Happy Tails Adoption Showcase:** Looking back at the prior month's adopted dogs. Each dog's photo is showcased on an animated card with their name, adoption date, and a heartfelt mini-story narrated by Charlie.
    * *Rule:* The Happy Tails script dives straight into the dog stories without repeating the podcast opening or sign-off.
-3. **Rainbow Bridge Memorial (Optional):** A gentle, respectful tribute segment honoring rescue dogs who have crossed the Rainbow Bridge. Features softer acoustic music and dignified presentation.
+### 4. Available Dogs Spotlight Segment:
+Showcasing current rescue dachshunds residing in CTDR foster homes who are actively seeking forever homes.
+* **Bonded Pair Automation:** If any available dog's bio indicates they are part of a bonded pair (e.g. "bonded", "bonded pair", "must be adopted together"), the agent automatically searches `https://www.ctdr.org/animals/search_process?type=simple&searchtext=<DOG_NAME>` to locate the partner's record and `detail_url`.
+* **Dual Presentation:** The video spotlight presents a dual side-by-side portrait showing both dogs with their individual names, traits, and a persistent "Bonded Pair • Adopt Together" badge. The narration concatenates and weaves both bios together.
+* **Wrap-Up Collage:** The episode concludes with a 1920x1080 6-card mosaic collage (`available_dogs_collage_16x9.png`) in Lone Star Texas Cyan (`#0284C7`) and Slate Navy (`#0F172A`). Bonded pairs feature both dogs side-by-side in their grid container.
+
+### 5. Rainbow Bridge Memorial (Optional): A gentle, respectful tribute segment honoring rescue dogs who have crossed the Rainbow Bridge. Features softer acoustic music and dignified presentation.
 4. **Specialty Comedy Sketch or B-Roll (Optional):** Seasonal or comedic cutaway scenes featuring Charlie (e.g., the October Halloween costume try-on montage).
 5. **Episode Conclusion & Call to Action (CTA):** Charlie recaps all topics, directs viewers to `ctdr.org` to foster, adopt, or donate, and signs off with his trademark catchphrase.
-6. **YouTube Video Package:** Formatted video description with chapter timestamps, CTDR donation links, URL placeholders (`[INSERT URL: ...]`), and hashtags.
+### 7. YouTube Video Package:
+Formatted video description with chapter timestamps, featured available dogs with direct `detail_url` links to their CTDR profiles, CTDR donation links, URL placeholders (`[INSERT URL: ...]`), and hashtags.
 
 ---
 
@@ -69,7 +76,7 @@ OpenMontage automates the assembly of Lone Star Doxie Talk using the **`lonestar
 |---|---|---|
 | **Pipeline Manifest** | OpenMontage Pipeline Engine | `pipeline_defs/lonestar-doxietalk.yaml` |
 | **Style Playbook** | OpenMontage Style Engine | `styles/lonestar-doxietalk.yaml` |
-| **Host Voice (TTS)** | ElevenLabs (`elevenlabs_tts`) | `CHARLIE_VOICE_ID=GdPqjbdsuwHYqzHrC45c` |
+| **Host Voice (TTS)** | ElevenLabs (`elevenlabs_tts`) | `CHARLIE_VOICE_ID=GdPqjbdsuwHYqzHrC45c`, **Model:** `eleven_v3`, **Stability:** `0.5` (50%) |
 | **Host Visual Avatar** | Kling AI Avatar (`fal-ai/kling-video/ai-avatar/v2/standard`) | Default Studio Portrait: `assets/lonestar-doxietalk/charlie_podcast_host_16x9.png` (or seasonal variant). **Default Prompt:** `"The dachshund podcast host looks into the camera and calmly speaks to his audience with natural, precise lip sync. He makes very small, subtle gestures with his paws as he speaks. His facial expressions remain calm and professional."` |
 | **Show Logo** | Brand Asset (Overlay / Outro) | `assets/lonestar-doxietalk/LoneStar_DoxieTalk_Logo.png` (1024x1024 transparent RGBA PNG) |
 | **Rescue Logo (CTDR)** | Brand Asset (Lower-thirds / Outro) | `assets/lonestar-doxietalk/ctdr.png` (486x486 transparent RGBA PNG) |
