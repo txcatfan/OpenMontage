@@ -1,0 +1,161 @@
+{
+  "version": "1.0",
+  "cooldown_episodes": 2,
+  "dogs": {
+    "22493255": {
+      "name": "Hallie",
+      "detail_url": "https://www.ctdr.org/animals/detail?AnimalID=22493255",
+      "highlights": [
+        {
+          "episode": 13,
+          "month": "November 2026"
+        }
+      ]
+    },
+    "22493136": {
+      "name": "Harmony",
+      "detail_url": "https://www.ctdr.org/animals/detail?AnimalID=22493136",
+      "highlights": [
+        {
+          "episode": 13,
+          "month": "November 2026"
+        }
+      ]
+    },
+    "22379147": {
+      "name": "Peanut",
+      "detail_url": "https://www.ctdr.org/animals/detail?AnimalID=22379147",
+      "highlights": [
+        {
+          "episode": 13,
+          "month": "November 2026"
+        }
+      ]
+    },
+    "16968838": {
+      "name": "Reecie",
+      "detail_url": "https://www.ctdr.org/animals/detail?AnimalID=16968838",
+      "highlights": [
+        {
+          "episode": 13,
+          "month": "November 2026"
+        }
+      ]
+    },
+    "20838541": {
+      "name": "China",
+      "detail_url": "https://www.ctdr.org/animals/detail?AnimalID=20838541",
+      "highlights": [
+        {
+          "episode": 13,
+          "month": "November 2026"
+        }
+      ]
+    },
+    "19175517": {
+      "name": "Annie",
+      "detail_url": "https://www.ctdr.org/animals/detail?AnimalID=19175517",
+      "highlights": [
+        {
+          "episode": 13,
+          "month": "November 2026"
+        }
+      ]
+    },
+    "20836720": {
+      "name": "Arty",
+      "detail_url": "https://www.ctdr.org/animals/detail?AnimalID=20836720",
+      "highlights": [
+        {
+          "episode": 13,
+          "month": "November 2026"
+        }
+      ]
+    },
+    "22903960": {
+      "name": "Lady Bird",
+      "detail_url": "https://www.ctdr.org/animals/detail?AnimalID=22903960",
+      "highlights": [
+        {
+          "episode": 14,
+          "month": "December 2026"
+        }
+      ]
+    },
+    "20491488": {
+      "name": "Baxter",
+      "detail_url": "https://www.ctdr.org/animals/detail?AnimalID=20491488",
+      "highlights": [
+        {
+          "episode": 14,
+          "month": "December 2026"
+        }
+      ]
+    },
+    "20491480": {
+      "name": "Juliette",
+      "detail_url": "https://www.ctdr.org/animals/detail?AnimalID=20491480",
+      "highlights": [
+        {
+          "episode": 14,
+          "month": "December 2026"
+        }
+      ]
+    },
+    "22856237": {
+      "name": "Sadie",
+      "detail_url": "https://www.ctdr.org/animals/detail?AnimalID=22856237",
+      "highlights": [
+        {
+          "episode": 14,
+          "month": "December 2026"
+        }
+      ]
+    },
+    "20394903": {
+      "name": "Buster",
+      "detail_url": "https://www.ctdr.org/animals/detail?AnimalID=20394903",
+      "highlights": [
+        {
+          "episode": 14,
+          "month": "December 2026"
+        }
+      ]
+    },
+    "22806793": {
+      "name": "Ella Langley",
+      "detail_url": "https://www.ctdr.org/animals/detail?AnimalID=22806793",
+      "highlights": [
+        {
+          "episode": 14,
+          "month": "December 2026"
+        }
+      ]
+    }
+  },
+  "episodes": {
+    "13": {
+      "month": "November 2026",
+      "featured_animal_ids": [
+        "22493255",
+        "22493136",
+        "22379147",
+        "16968838",
+        "20838541",
+        "19175517",
+        "20836720"
+      ]
+    },
+    "14": {
+      "month": "December 2026",
+      "featured_animal_ids": [
+        "22903960",
+        "20491488",
+        "20491480",
+        "22856237",
+        "20394903",
+        "22806793"
+      ]
+    }
+  }
+}
